@@ -1,0 +1,6 @@
+{
+  "name": "Fast Write",
+  "description": "Professional tez yozish platformasi. O'rganish va amaliyot uchun mo'ljallangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
